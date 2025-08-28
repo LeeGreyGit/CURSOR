@@ -3,6 +3,7 @@
 - [ショートカットキー](#ショートカットキー)
 - [カウンターの仕様](#カウンターの仕様)
 - [パスワード生成プログラム](#パスワード生成プログラム)
+- [Git](#Git)
 - [画面の説明](#画面の説明)
 
 # はじめに
@@ -23,7 +24,6 @@
 
 - カウンターは0から始まり、1ずつ増えていきます。
 - カウンターはリセットボタンで0に戻ります。
-- カウンターはクリックすると1ずつ増えます。
 - カウンターはクリックすると1ずつ増えます。
 
 ---
@@ -112,7 +112,7 @@ import { generatePassword } from './src/main';
 
 // 単一のパスワードを生成
 const password = generatePassword();
-console.log(password); // 例: "A7zK9mPx4Qn2"
+console.log(password);
 ```
 
 ---
@@ -121,11 +121,18 @@ console.log(password); // 例: "A7zK9mPx4Qn2"
 
 10<sub>2</sub> = 100
 
+### テーブルの例
 | ヘッダー1 | ヘッダー2 | ヘッダー3 |
 | --------- | --------- | --------- |
 | データ1   | データ2   | データ3   |
 | データ4   | データ5   | データ6   |
 
+## Git
+```
+git config pull.rebase false # merge
+git config pull.rebase true # rebase
+git config pull.ff only # fast-forward only
+```
 
 ---
 ## 画面の説明
