@@ -1,0 +1,21 @@
+{
+  "name": "cursor",
+  "version": "1.0.0",
+  "description": "- [はじめに](#はじめに) - [カウンターの仕様](#カウンターの仕様) - [画面の説明](#画面の説明)",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/main.js",
+    "dev": "ts-node src/main.ts",
+    "build": "tsc src/main.ts --outDir dist",
+    "compile-and-run": "tsc src/main.ts && node src/main.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
